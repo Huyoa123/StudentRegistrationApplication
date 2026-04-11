@@ -1,4 +1,4 @@
-﻿namespace StudentRegistrationApplication
+namespace StudentRegistrationApplication
 {
     partial class Form1
     {
@@ -43,6 +43,15 @@
             this.cmbmonth = new System.Windows.Forms.ComboBox();
             this.cmbyear = new System.Windows.Forms.ComboBox();
             this.button1 = new System.Windows.Forms.Button();
+            this.label2 = new System.Windows.Forms.Label();
+            this.cmbProgram = new System.Windows.Forms.ComboBox();
+            this.pictureBoxStudent = new System.Windows.Forms.PictureBox();
+            this.button2 = new System.Windows.Forms.Button();
+            this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
+            this.openFileDialog2 = new System.Windows.Forms.OpenFileDialog();
+            this.openFileDialog3 = new System.Windows.Forms.OpenFileDialog();
+            this.openFileDialog4 = new System.Windows.Forms.OpenFileDialog();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxStudent)).BeginInit();
             this.SuspendLayout();
             // 
             // label1
@@ -182,6 +191,7 @@
             this.cmbday.Name = "cmbday";
             this.cmbday.Size = new System.Drawing.Size(72, 28);
             this.cmbday.TabIndex = 11;
+            this.cmbday.Click += new System.EventHandler(this.StudentRegistration_Load);
             // 
             // cmbmonth
             // 
@@ -192,6 +202,7 @@
             this.cmbmonth.Name = "cmbmonth";
             this.cmbmonth.Size = new System.Drawing.Size(89, 28);
             this.cmbmonth.TabIndex = 12;
+            this.cmbmonth.Click += new System.EventHandler(this.StudentRegistration_Load);
             // 
             // cmbyear
             // 
@@ -202,18 +213,76 @@
             this.cmbyear.Name = "cmbyear";
             this.cmbyear.Size = new System.Drawing.Size(98, 28);
             this.cmbyear.TabIndex = 13;
+            this.cmbyear.Click += new System.EventHandler(this.StudentRegistration_Load);
             // 
             // button1
             // 
             this.button1.BackColor = System.Drawing.Color.Crimson;
             this.button1.Font = new System.Drawing.Font("Snap ITC", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button1.ForeColor = System.Drawing.Color.LightCyan;
-            this.button1.Location = new System.Drawing.Point(301, 445);
+            this.button1.Location = new System.Drawing.Point(276, 494);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(236, 70);
             this.button1.TabIndex = 14;
             this.button1.Text = " REGISTER STUDENT";
             this.button1.UseVisualStyleBackColor = false;
+            this.button1.Click += new System.EventHandler(this.Register_Click);
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.BackColor = System.Drawing.Color.Transparent;
+            this.label2.Font = new System.Drawing.Font("Snap ITC", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.Color.HotPink;
+            this.label2.Image = global::StudentRegistrationApplication.Properties.Resources.Screenshot_2026_02_28_173758;
+            this.label2.Location = new System.Drawing.Point(63, 448);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(189, 22);
+            this.label2.TabIndex = 15;
+            this.label2.Text = "Program to apply:";
+            // 
+            // cmbProgram
+            // 
+            this.cmbProgram.FormattingEnabled = true;
+            this.cmbProgram.Location = new System.Drawing.Point(276, 449);
+            this.cmbProgram.Name = "cmbProgram";
+            this.cmbProgram.Size = new System.Drawing.Size(236, 21);
+            this.cmbProgram.TabIndex = 16;
+            this.cmbProgram.Click += new System.EventHandler(this.StudentRegistration_Load);
+            // 
+            // pictureBoxStudent
+            // 
+            this.pictureBoxStudent.Location = new System.Drawing.Point(637, 110);
+            this.pictureBoxStudent.Name = "pictureBoxStudent";
+            this.pictureBoxStudent.Size = new System.Drawing.Size(214, 177);
+            this.pictureBoxStudent.TabIndex = 17;
+            this.pictureBoxStudent.TabStop = false;
+            // 
+            // button2
+            // 
+            this.button2.Location = new System.Drawing.Point(665, 293);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(157, 35);
+            this.button2.TabIndex = 18;
+            this.button2.Text = "BROWSE";
+            this.button2.UseVisualStyleBackColor = true;
+            this.button2.Click += new System.EventHandler(this.btnBrowse_Click);
+            // 
+            // openFileDialog1
+            // 
+            this.openFileDialog1.FileName = "openFileDialog1";
+            // 
+            // openFileDialog2
+            // 
+            this.openFileDialog2.FileName = "openFileDialog2";
+            // 
+            // openFileDialog3
+            // 
+            this.openFileDialog3.FileName = "openFileDialog3";
+            // 
+            // openFileDialog4
+            // 
+            this.openFileDialog4.FileName = "openFileDialog4";
             // 
             // Form1
             // 
@@ -221,6 +290,10 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::StudentRegistrationApplication.Properties.Resources.karog0_1;
             this.ClientSize = new System.Drawing.Size(913, 576);
+            this.Controls.Add(this.button2);
+            this.Controls.Add(this.pictureBoxStudent);
+            this.Controls.Add(this.cmbProgram);
+            this.Controls.Add(this.label2);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.cmbyear);
             this.Controls.Add(this.cmbmonth);
@@ -238,7 +311,7 @@
             this.Controls.Add(this.label1);
             this.Name = "Form1";
             this.Text = "Form1";
-            this.Load += new System.EventHandler(this.StudentRegistrationApllication_click);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxStudent)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -261,6 +334,14 @@
         private System.Windows.Forms.ComboBox cmbmonth;
         private System.Windows.Forms.ComboBox cmbyear;
         private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.ComboBox cmbProgram;
+        private System.Windows.Forms.PictureBox pictureBoxStudent;
+        private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.OpenFileDialog openFileDialog1;
+        private System.Windows.Forms.OpenFileDialog openFileDialog2;
+        private System.Windows.Forms.OpenFileDialog openFileDialog3;
+        private System.Windows.Forms.OpenFileDialog openFileDialog4;
     }
 }
 
